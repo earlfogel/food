@@ -26,7 +26,7 @@
 * [Baked Bannock](#baked-bannock)
 * [Cinnamon Breakfast Cake](#cinnamon-breakfast-cake)
 * [German Apple Pancake](#german-apple-pancake)
-* [German Apple Pancake 2](#german-apple-pancake-2)
+* [Dutch Apple Pancake](#dutch-apple-pancake)
 * [Cottage Cheese Pancakes](#cottage-cheese-pancakes)
 * [Potato Pancakes](#potato-pancakes)
 * [Waffles](#waffles)
@@ -85,14 +85,16 @@ Bake in buttered 8" square pan, 375 F for 30 minutes.
 1 tsp caraway seeds<br/>
 2 tbsp brown sugar<br/>
 1 egg, beaten<br/>
-2 cup yogurt (or 1 cup yogurt, 1 cup milk, 1 tbsp vinegar)<br/>
+1 cup yogurt</br>
+1 cup milk</br>
+1 tbsp vinegar<br/>
 rolled oats<br/>
 
 Combine flours, baking powder, soda, salt, caraway and sugar in a large bowl.
 
-Mix the egg and yogurt and stir into the dry ingredients just to blend.
+Mix the egg, milk and yogurt and stir into the dry ingredients just to blend.
 
-Sprinkle with oats and turn out onto buttered cookie sheet.
+Sprinkle with oats and turn out into a large loaf pan (buttered) or cookie sheet.
 
 Bake at 375 F for 45-50 minutes or until it sounds hollow when tapped on
 the bottom.
@@ -383,7 +385,7 @@ Simmer until apples are soft, about 5 minutes.
 
 Pour over pancake and serve.
 
-## German Apple Pancake 2
+## Dutch Apple Pancake
 
 1-2 apples, thinly sliced<br/>
 3 tbsp butter<br/>
@@ -952,6 +954,8 @@ seasoning salt<br/>
 oregano<br/>
 juice from 1/2 a lemon (optional)<br/>
 
+Boil the ribs for at least 1 hour to soften them.
+
 Place ribs concave side up.  Sprinkle on spices and bake at 350 F for 30
 minutes on each side.
 
@@ -1329,7 +1333,8 @@ Serve with homemade croutons or toast.
 * [Lemon Pudding](#lemon-pudding)
 * [Lemon Bars](#lemon-bars)
 * [Lemon Loaf or Cupcakes](#lemon-loaf-or-cupcakes)
-* [What To Do With Half A Lemon Tartes](#what-to-do-with-half-a-lemon-tartes)
+* [What To Do With Half A Lemon Tarts](#what-to-do-with-half-a-lemon-tarts)
+* [Lemon Layer Cake with Lemon Cream Cheese Frosting](#lemon-layer-cake-with-lemon-cream-cheese-frosting)
 * [Brownies](#brownies)
 * [Gluten Free Brownies](#gluten-free-brownies)
 * [Chocolate Oatmeal Squares](#chocolate-oatmeal-squares)
@@ -1496,12 +1501,10 @@ Top with frozen strawberries.
 5 tbsp flour<br/>
 1 tsp vanilla<br/>
 1 cup cream or 1/2 c milk<br/>
-1 can cherry pie filling<br/>
 
 Spread graham wafer crumbs in the bottom of a 9" round cake pan.
 
-Beat cream cheese and sugar, then mix in remaining ingredients
-(except pie filling).
+Cream cream cheese and sugar, then mix in remaining ingredients.
 
 Bake at 350 F 35-40 minutes.
 
@@ -1511,6 +1514,8 @@ Cool on the counter for a while, then refrigerate.
 When cool, top with cherry pie filling, or homemade cherry topping.
 
 ** Cherry Topping **:<br/>
+
+1 can cherry pie filling, or:<br/><br/>
 2 cup pitted cherries (fresh or frozen)<br/>
 1/2 cup water<br/>
 1/4 cup sugar<br/>
@@ -1522,7 +1527,7 @@ Cook slowly, stirring, until the sauce turns clear and thickens,
 
 When cool, spoon onto cake.
 
-Note: use less sugar for sweet cherries, less lemon juice for sour.
+Note: for sour cherries leave out lemon juice.
 
 ## Chocolate Marble Cheese Cake
 
@@ -1728,7 +1733,7 @@ consistency, spoon a bit onto a cold plate and cool in fridge.
 
 ### Apple Cake
 
-Replace apricot filling with:
+Reduce streusal and replace apricot filling with:
 
 3-4 apples, sliced<br/>
 1/4 cup butter<br/>
@@ -1774,7 +1779,7 @@ through.
 1 1/2 cup sugar<br/>
 1 lb honey (1 1/3 cups)<br/>
 1/2 cup oil<br/>
-1/2 cup stong tea<br/>
+1/2 cup strong tea<br/>
 6 1/2 oz coke<br/>
 4 cup flour<br/>
 2 tsp baking soda<br/>
@@ -1890,9 +1895,6 @@ Pour into buttered 8" square pan and bake at 350 F for 25-30 minutes.
 1/2 cup coconut<br/>
 
 Mix together and spread on cake.  Broil carefully until lightly golden.
-
-Apple cake: replace cocoa and milk with 1/2 cup apple sauce, 1 1/2 tsp cinnamon,
-1/2 tsp nutmeg and 1/4 tsp cloves.
 
 ## Killer Chocolate Torte
 
@@ -2185,7 +2187,7 @@ Bake at 350 F for 15 to 20 minutes.
 2 eggs<br/>
 1 lemon<br/>
 
-Whisk together sugar, flour, eggs, lemon juice and zest.
+Whisk together sugar, flour, baking powder, eggs, lemon juice and zest.
 Pour over baked crust.
 Bake an additional 20 minutes.
 
@@ -2218,13 +2220,13 @@ cream cheese icing</a> or <a href="#lemon-glaze">lemon glaze</a>.
 
 <small>https://sallysbakingaddiction.com/homemade-lemon-cupcakes-with-vanilla-frosting/</small>
 
-## What To Do With Half A Lemon Tartes
+## What To Do With Half A Lemon Tarts
 
 1/4 cup butter<br/>
 1/4 cup sugar<br/>
 1/2 cup flour<br/>
 
-Mix and press into bottom of six muffin cups.
+Mix and press into bottom of 6-8 muffin cups.
 Bake at 350 F for 15 minutes.
 
 1/2 cup sugar, or a bit less<br/>
@@ -2236,6 +2238,46 @@ Bake at 350 F for 15 minutes.
 Whisk it all together.
 Pour over baked crust.
 Bake an additional 15-20 minutes.
+
+## Lemon Layer Cake with Lemon Cream Cheese Frosting
+
+Cake:
+
+3 cup flour<br/>
+2 1/2 tsp baking powder<br/>
+1/2 tsp baking soda<br/>
+1/2 tsp salt<br/>
+1 cup butter, soft<br/>
+1 3/4 cup sugar<br/>
+3 eggs<br/>
+2 tsp vanilla extract<br/>
+1 cup  whole milk, at room temperature<br/>
+1 heaping tbsp lemon zest (about 2 lemons)<br/>
+1/3 cup fresh lemon juice (about 2 lemons)(more)<br/>
+
+Beat butter and sugar until smooth and creamy, then mix in eggs and vanilla.
+
+Stir in milk, lemon zest, and lemon juice and mix just until combined.
+
+With the mixer on low speed, add the dry ingredients just until combined.
+
+Spread batter in two buttered 9" cake pans and bake at 350 F 25-30 minutes.
+
+Frosting:
+
+1 cup butter, soft<br/>
+8 ounces cheese, soft<br/>
+4 1/2 cup icing sugar<br/>
+3 tbsp lemon juice<br/>
+1 tsp vanilla extract<br/>
+pinch salt<br/>
+
+Beat butter and cream cheese until completely smooth. Stir in lemon juice,
+vanilla and salt. Add icing sugar on low speed, then gradually increase to
+high speed and beat for 3 minutes. Add more icing sugar if frosting is too
+thin, more lemon juice if frosting is too thick.
+
+<small>https://sallysbakingaddiction.com/lemon-cake/</small>
 
 ## Brownies
 
@@ -2834,6 +2876,8 @@ Makes 12 muffins.
 * [Cream Cheese Icing](#cream-cheese-icing)
 * [Lemon Cream Cheese Icing](#lemon-cream-cheese-icing)
 * [Lemon Glaze](#lemon-glaze)
+* [Cherry Sauce](#cherry-sauce)
+* [Strawberry Sauce](#strawberry-sauce)
 
 
 <br/> <!-- force page break -->
@@ -2899,6 +2943,33 @@ Next time: reduce butter, sugar and lemon
 
 Mix sifted icing sugar and lemon juice.
 
+## Cherry Sauce
+
+2 cup pitted cherries (fresh or frozen)<br/>
+1/2 cup water<br/>
+1/4 cup sugar<br/>
+1 tbsp lemon juice<br/>
+1 tbsp corn starch<br/>
+
+Cook slowly, stirring, until the sauce turns clear and thickens,
+3-5 minutes.
+
+## Strawberry Sauce
+
+2 cup sliced strawberries (fresh or frozen)<br/>
+1/4 cup water<br/>
+1/4 cup sugar<br/>
+
+Cook slowly, stirring, until berries soften, 3-5 minutes.
+
+# Apple Filling
+
+3-4 tart apples, sliced<br/>
+1/4 cup butter (less)<br/>
+1/4 cup brown sugar<br/>
+2 tsp cinnamon (more?)<br/>
+
+Simmer until apples are soft, about 5 minutes.
 
 # Pie
 
@@ -3012,7 +3083,6 @@ Graham Wafer Crust:<br/>
 3 tbsp icing sugar<br/>
 
 Mix and spread in pie shell.
-8 oz cream cheese (optional)<br/>
 
 Filling:<br/>
 1 package strawberry jello<br/>
